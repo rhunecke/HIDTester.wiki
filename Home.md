@@ -1,4 +1,4 @@
-Welcome to the HIDTester wiki!
+Welcome to the HID Tester wiki!
 
 Here's a Demo:
 
